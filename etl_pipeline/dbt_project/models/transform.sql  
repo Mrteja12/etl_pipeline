@@ -1,0 +1,7 @@
+SELECT
+  id,
+  userId,
+  title,
+  body
+FROM `teja7-464008.my_dataset.raw_data`
+WHERE userId = 1

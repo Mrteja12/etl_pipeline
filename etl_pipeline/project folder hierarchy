@@ -1,0 +1,29 @@
+API_BigQuery_Etl_Pipeline/
+└── etl_pipeline/
+    ├── README.md                         # Project overview and setup instructions
+    ├── requirements.txt                  # Python dependencies
+    ├── .env                              # Environment variables (e.g., credentials)
+    ├── main.py                           # Main entry point to run the ETL pipeline manually
+    ├── config/
+    │   └── config.yaml                   # Configuration like API URL, GCS bucket, BQ table info
+    ├── dags/
+    │   └── etl_api_to_bq_dag.py          # Airflow DAG for scheduling the pipeline
+    |── dbt_project/                   # 🔹 DBT project added here
+    │       ├── dbt_project.yml            # Main config file for DBT
+    │       ├── profiles.yml               # DBT connection config (used locally or in CI)
+    │       └── models/                    # SQL models folder
+    │           └── transform.sql           # SQL logic to transform BigQuery data
+    ├── scripts/
+    │   ├── __init__.py                   # Makes this a Python module
+    │   ├── extract/
+    │   │   └── fetch_api_data.py         # Script to fetch data from external API
+    │   ├── load/
+    │   │   ├── upload_to_gcs.py          # Upload fetched data to GCS
+    │   │   └── load_to_bq.py             # Load data from GCS into BigQuery
+    │   └── transform/
+    │        └── spark_transform.py     # 🔹 PySpark-based transformation                       
+    ├── utils/
+    │   └── logger.py                     # Custom logging setup
+
+
+

@@ -1,0 +1,8 @@
+api_url: "https://jsonplaceholder.typicode.com/posts"
+gcs:
+  bucket: "your-gcs-bucket"
+  raw_blob: "raw/api_data.json"
+bigquery:
+  dataset: "my_dataset"
+  raw_table: "raw_data"
+  final_table: "final_data"

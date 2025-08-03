@@ -1,0 +1,14 @@
+name: 'api_bq_etl'         # Enclose in quotes for safety
+version: '1.0'
+profile: 'default'         # Should match your profile name in profiles.yml
+config-version: 2
+
+model-paths:
+  - models
+
+target-path: target
+
+clean-targets:
+  - target
+  - dbt_modules
+

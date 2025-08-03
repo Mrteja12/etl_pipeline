@@ -1,0 +1,40 @@
+# API data fetching: requests
+
+ GCS operations: google-cloud-storage
+
+BigQuery operations: google-cloud-bigquery
+
+Environment variable management: python-dotenv
+
+cdWorkflow orchestration: airflow
+
+# API data fetching
+requests
+
+# GCP Services
+google-cloud-storage
+google-cloud-bigquery
+
+# Environment variable loading
+python-dotenv
+
+# Airflow for DAG orchestration
+apache-airflow==2.8.0
+
+# Core dependencies
+requests==2.31.0
+python-dotenv==1.0.1
+PyYAML==6.0.1
+
+# Google Cloud dependencies
+google-cloud-storage==2.16.0
+google-cloud-bigquery==3.21.0
+google-auth==2.29.0
+google-api-core==2.18.0
+
+# Airflow (Optional if you're using Cloud Composer or local DAG testing)
+apache-airflow==2.8.1
+apache-airflow-providers-google==10.14.0
+
+# Logging and utility
+loguru==0.7.2
